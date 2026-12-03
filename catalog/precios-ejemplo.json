@@ -1,0 +1,326 @@
+[
+  {
+    "id": 218,
+    "nombre": "Desodorante Líquido 1 L",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 214,
+    "nombre": "Poett Ambientador Frescura de lavanda",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 212,
+    "nombre": "Sapolio Ambientador Coco Tropical",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 210,
+    "nombre": "Sapolio Ambientador Manzana y Canela",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 208,
+    "nombre": "Killer Mata moscas y mosquitos",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 206,
+    "nombre": "Killer Casa y Jardín",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 204,
+    "nombre": "Killer Mata todo insecto",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 202,
+    "nombre": "Killer Mata arañas y cucarachas",
+    "tipo": "simple",
+    "precio": "3490"
+  },
+  {
+    "id": 199,
+    "nombre": "Clorysol Algicida piscinas",
+    "tipo": "simple",
+    "precio": "8990"
+  },
+  {
+    "id": 196,
+    "nombre": "Clorysol Cloro granulado (disolución rápida)",
+    "tipo": "simple",
+    "precio": "8990"
+  },
+  {
+    "id": 193,
+    "nombre": "Clorysol Cloro en tabletas (disolución lenta)",
+    "tipo": "simple",
+    "precio": "8990"
+  },
+  {
+    "id": 189,
+    "nombre": "Clorysol Sube pH granulado",
+    "tipo": "simple",
+    "precio": "8990"
+  },
+  {
+    "id": 185,
+    "nombre": "Clorysol Decantador clarificante granulado",
+    "tipo": "simple",
+    "precio": "8990"
+  },
+  {
+    "id": 180,
+    "nombre": "Shampoo de Alfombra",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 174,
+    "nombre": "Car Clean Shampoo de auto",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 170,
+    "nombre": "Kensilk Renovador de gomas",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 165,
+    "nombre": "Kensilk Silicona crema",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 161,
+    "nombre": "Atrapa Polvo 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 158,
+    "nombre": "Virginia LustraMuebles Lavanda 250 ml",
+    "tipo": "simple",
+    "precio": "2490"
+  },
+  {
+    "id": 155,
+    "nombre": "Virginia LustraMuebles Vainilla 250 ml",
+    "tipo": "simple",
+    "precio": "2490"
+  },
+  {
+    "id": 152,
+    "nombre": "Cif Crema multiuso",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 148,
+    "nombre": "Jet Clean Detergente multiuso",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 142,
+    "nombre": "Cristalux Limpiavidrios",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 138,
+    "nombre": "Soft Classic suavizante 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 135,
+    "nombre": "Soft Piel sensible suavizante 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 133,
+    "nombre": "Fuzol Color Plus suavizante",
+    "tipo": "simple",
+    "precio": "4990"
+  },
+  {
+    "id": 131,
+    "nombre": "Máximo Detergente líquido 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 129,
+    "nombre": "Ariel Doble Poder concentrado 1,8 L",
+    "tipo": "simple",
+    "precio": "4990"
+  },
+  {
+    "id": 127,
+    "nombre": "Rinso Lirios y Rosas 500 ml",
+    "tipo": "simple",
+    "precio": "2490"
+  },
+  {
+    "id": 124,
+    "nombre": "OMO Piel sensible 500 ml",
+    "tipo": "simple",
+    "precio": "2490"
+  },
+  {
+    "id": 122,
+    "nombre": "Popeye Detergente líquido hipoalergénico Matic",
+    "tipo": "simple",
+    "precio": "4990"
+  },
+  {
+    "id": 117,
+    "nombre": "Jet Clean Detergente de ropa",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 113,
+    "nombre": "Fuzol Ultra Power Cocina 750 ml",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 111,
+    "nombre": "Virginia Lavalozas biodegradable limón (repuesto)",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 109,
+    "nombre": "Quix Ultra Concentrado 300 ml",
+    "tipo": "simple",
+    "precio": "2490"
+  },
+  {
+    "id": 105,
+    "nombre": "Quix Máximo Desengrase",
+    "tipo": "variable",
+    "precio": "2490"
+  },
+  {
+    "id": 100,
+    "nombre": "Brizol Lavalozas concentrado",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 97,
+    "nombre": "Igenix Clorogel Eucaliptus",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 95,
+    "nombre": "Clorinda Ropa Color",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 93,
+    "nombre": "Clorox Ropa Sin Cloro Ultra Quitamanchas 4 en 1",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 91,
+    "nombre": "Clorox Ropa Quitamanchas Blancos Intensos",
+    "tipo": "simple",
+    "precio": "2990"
+  },
+  {
+    "id": 86,
+    "nombre": "Alcohol Gel",
+    "tipo": "variable",
+    "precio": "2490"
+  },
+  {
+    "id": 82,
+    "nombre": "Aqualimp Cloro Gel 5 L",
+    "tipo": "simple",
+    "precio": "6990"
+  },
+  {
+    "id": 79,
+    "nombre": "Cloro doméstico desinfectante 5 L",
+    "tipo": "simple",
+    "precio": "6990"
+  },
+  {
+    "id": 74,
+    "nombre": "Cloro Hogar",
+    "tipo": "variable",
+    "precio": "990"
+  },
+  {
+    "id": 67,
+    "nombre": "Cera Piso Rojo",
+    "tipo": "variable",
+    "precio": "2490"
+  },
+  {
+    "id": 63,
+    "nombre": "Jabón Líquido 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 61,
+    "nombre": "Ácido Muriático 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 59,
+    "nombre": "Líquido Descalcificador 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 55,
+    "nombre": "Quita Sarro",
+    "tipo": "variable",
+    "precio": "1990"
+  },
+  {
+    "id": 50,
+    "nombre": "LA-200 Desengrasante industrial",
+    "tipo": "variable",
+    "precio": "2290"
+  },
+  {
+    "id": 46,
+    "nombre": "Abrillantador 1 L",
+    "tipo": "simple",
+    "precio": "1990"
+  },
+  {
+    "id": 38,
+    "nombre": "Mantenedor de Pisos Kenmop",
+    "tipo": "variable",
+    "precio": "2190"
+  },
+  {
+    "id": 24,
+    "nombre": "Cera líquida Pro-Wax Brillo Intenso",
+    "tipo": "variable",
+    "precio": "2990"
+  }
+]

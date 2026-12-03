@@ -1,0 +1,32 @@
+# Credenciales
+acceso.txt
+.env
+.env.*
+
+# Cachés / herramientas locales
+.playwright-mcp/
+.superpowers/
+.claude/settings.local.json
+
+# Archivos pesados de origen (fotos, zips, plantilla)
+Fotos productos JPG/
+*.zip
+furnatur-furniture-ecommerce-elementor-template-*/
+
+# Excel de origen / exports generados
+*.xlsx
+exports/
+
+# Salidas generadas y respaldos del sitio
+build/
+backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+*.swp

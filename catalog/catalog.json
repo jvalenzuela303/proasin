@@ -1,0 +1,711 @@
+{
+  "categories": [
+    "Ceras y mantenedores de pisos",
+    "Desengrasantes y limpieza industrial",
+    "Cloros y desinfectantes",
+    "Cocina y lavalozas",
+    "Ropa: detergentes y suavizantes",
+    "Vidrios, muebles y multiuso",
+    "Automotriz",
+    "Piscinas",
+    "Insecticidas y ambientadores"
+  ],
+  "products": [
+    {
+      "name": "Cera líquida Pro-Wax Brillo Intenso",
+      "category": "Ceras y mantenedores de pisos",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7605",
+        "IMG_7617",
+        "IMG_7618",
+        "IMG_7619",
+        "IMG_7620",
+        "IMG_7641",
+        "IMG_7646",
+        "IMG_7647",
+        "IMG_7649"
+      ],
+      "variations": [
+        {
+          "attribute": "Presentación",
+          "value": "Incolora 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Negra 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Roja 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Incolora 1 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Negra 1 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Roja 1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Mantenedor de Pisos Kenmop",
+      "category": "Ceras y mantenedores de pisos",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7626",
+        "IMG_7627",
+        "IMG_7628",
+        "IMG_7629",
+        "IMG_7660",
+        "IMG_7653",
+        "IMG_7654"
+      ],
+      "variations": [
+        {
+          "attribute": "Presentación",
+          "value": "Lavanda 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Vainilla 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Primavera 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Frutal 5 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Vainilla 1 L"
+        },
+        {
+          "attribute": "Presentación",
+          "value": "Lavanda 1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Abrillantador 1 L",
+      "category": "Ceras y mantenedores de pisos",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7650"
+      ]
+    },
+    {
+      "name": "LA-200 Desengrasante industrial",
+      "category": "Desengrasantes y limpieza industrial",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7606",
+        "IMG_7607",
+        "IMG_7657"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Quita Sarro",
+      "category": "Desengrasantes y limpieza industrial",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7608",
+        "IMG_7662"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "name": "Líquido Descalcificador 1 L",
+      "category": "Desengrasantes y limpieza industrial",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7658"
+      ]
+    },
+    {
+      "name": "Ácido Muriático 1 L",
+      "category": "Desengrasantes y limpieza industrial",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7661"
+      ]
+    },
+    {
+      "name": "Jabón Líquido 1 L",
+      "category": "Desengrasantes y limpieza industrial",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7665"
+      ]
+    },
+    {
+      "name": "Cera Piso Rojo",
+      "category": "Ceras y mantenedores de pisos",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7668",
+        "IMG_7669",
+        "IMG_7652"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "name": "Cloro Hogar",
+      "category": "Cloros y desinfectantes",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7613",
+        "IMG_7614",
+        "IMG_7615",
+        "IMG_7699"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Cloro doméstico desinfectante 5 L",
+      "category": "Cloros y desinfectantes",
+      "brand": "",
+      "images": [
+        "IMG_7666",
+        "IMG_7667"
+      ]
+    },
+    {
+      "name": "Aqualimp Cloro Gel 5 L",
+      "category": "Cloros y desinfectantes",
+      "brand": "Aqualimp",
+      "images": [
+        "IMG_7636",
+        "IMG_7637"
+      ]
+    },
+    {
+      "name": "Alcohol Gel",
+      "category": "Cloros y desinfectantes",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7632",
+        "IMG_7633",
+        "IMG_7656"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "name": "Clorox Ropa Quitamanchas Blancos Intensos",
+      "category": "Cloros y desinfectantes",
+      "brand": "Clorox",
+      "images": [
+        "IMG_7696",
+        "IMG_7697"
+      ]
+    },
+    {
+      "name": "Clorox Ropa Sin Cloro Ultra Quitamanchas 4 en 1",
+      "category": "Cloros y desinfectantes",
+      "brand": "Clorox",
+      "images": [
+        "IMG_7698"
+      ]
+    },
+    {
+      "name": "Clorinda Ropa Color",
+      "category": "Cloros y desinfectantes",
+      "brand": "Clorinda",
+      "images": [
+        "IMG_7701"
+      ]
+    },
+    {
+      "name": "Igenix Clorogel Eucaliptus",
+      "category": "Cloros y desinfectantes",
+      "brand": "Igenix",
+      "images": [
+        "IMG_7702"
+      ]
+    },
+    {
+      "name": "Brizol Lavalozas concentrado",
+      "category": "Cocina y lavalozas",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7609",
+        "IMG_7659"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Quix Máximo Desengrase",
+      "category": "Cocina y lavalozas",
+      "brand": "Quix",
+      "images": [
+        "IMG_7703",
+        "IMG_7704"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "750 ml"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "500 ml"
+        }
+      ]
+    },
+    {
+      "name": "Quix Ultra Concentrado 300 ml",
+      "category": "Cocina y lavalozas",
+      "brand": "Quix",
+      "images": [
+        "IMG_7705"
+      ]
+    },
+    {
+      "name": "Virginia Lavalozas biodegradable limón (repuesto)",
+      "category": "Cocina y lavalozas",
+      "brand": "Virginia",
+      "images": [
+        "IMG_7706"
+      ]
+    },
+    {
+      "name": "Fuzol Ultra Power Cocina 750 ml",
+      "category": "Cocina y lavalozas",
+      "brand": "Fuzol",
+      "images": [
+        "IMG_7707"
+      ]
+    },
+    {
+      "name": "Jet Clean Detergente de ropa",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7655",
+        "IMG_7670",
+        "IMG_7671"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Popeye Detergente líquido hipoalergénico Matic",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Popeye",
+      "images": [
+        "IMG_7708",
+        "IMG_7709"
+      ]
+    },
+    {
+      "name": "OMO Piel sensible 500 ml",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "OMO",
+      "images": [
+        "IMG_7711"
+      ]
+    },
+    {
+      "name": "Rinso Lirios y Rosas 500 ml",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Rinso",
+      "images": [
+        "IMG_7712",
+        "IMG_7713"
+      ]
+    },
+    {
+      "name": "Ariel Doble Poder concentrado 1,8 L",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Ariel",
+      "images": [
+        "IMG_7717"
+      ]
+    },
+    {
+      "name": "Máximo Detergente líquido 1 L",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Máximo",
+      "images": [
+        "IMG_7663"
+      ]
+    },
+    {
+      "name": "Fuzol Color Plus suavizante",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Fuzol",
+      "images": [
+        "IMG_7710"
+      ]
+    },
+    {
+      "name": "Soft Piel sensible suavizante 1 L",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Soft",
+      "images": [
+        "IMG_7714"
+      ]
+    },
+    {
+      "name": "Soft Classic suavizante 1 L",
+      "category": "Ropa: detergentes y suavizantes",
+      "brand": "Soft",
+      "images": [
+        "IMG_7715",
+        "IMG_7716"
+      ]
+    },
+    {
+      "name": "Cristalux Limpiavidrios",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7610",
+        "IMG_7611",
+        "IMG_7645"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Jet Clean Detergente multiuso",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7612",
+        "IMG_7616",
+        "IMG_7664"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Cif Crema multiuso",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "Cif",
+      "images": [
+        "IMG_7700"
+      ]
+    },
+    {
+      "name": "Virginia LustraMuebles Vainilla 250 ml",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "Virginia",
+      "images": [
+        "IMG_7692",
+        "IMG_7695"
+      ]
+    },
+    {
+      "name": "Virginia LustraMuebles Lavanda 250 ml",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "Virginia",
+      "images": [
+        "IMG_7693",
+        "IMG_7694"
+      ]
+    },
+    {
+      "name": "Atrapa Polvo 1 L",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7642",
+        "IMG_7643"
+      ]
+    },
+    {
+      "name": "Kensilk Silicona crema",
+      "category": "Automotriz",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7622",
+        "IMG_7623",
+        "IMG_7648"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Kensilk Renovador de gomas",
+      "category": "Automotriz",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7624",
+        "IMG_7625"
+      ]
+    },
+    {
+      "name": "Car Clean Shampoo de auto",
+      "category": "Automotriz",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7630",
+        "IMG_7631",
+        "IMG_7644"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "name": "Shampoo de Alfombra",
+      "category": "Vidrios, muebles y multiuso",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7634",
+        "IMG_7635",
+        "IMG_7651"
+      ],
+      "variations": [
+        {
+          "attribute": "Tamaño",
+          "value": "5 L"
+        },
+        {
+          "attribute": "Tamaño",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "name": "Clorysol Decantador clarificante granulado",
+      "category": "Piscinas",
+      "brand": "Clorysol",
+      "images": [
+        "IMG_7672",
+        "IMG_7673"
+      ]
+    },
+    {
+      "name": "Clorysol Sube pH granulado",
+      "category": "Piscinas",
+      "brand": "Clorysol",
+      "images": [
+        "IMG_7674",
+        "IMG_7675",
+        "IMG_7676"
+      ]
+    },
+    {
+      "name": "Clorysol Cloro en tabletas (disolución lenta)",
+      "category": "Piscinas",
+      "brand": "Clorysol",
+      "images": [
+        "IMG_7677",
+        "IMG_7678",
+        "IMG_7681"
+      ]
+    },
+    {
+      "name": "Clorysol Cloro granulado (disolución rápida)",
+      "category": "Piscinas",
+      "brand": "Clorysol",
+      "images": [
+        "IMG_7682",
+        "IMG_7683"
+      ]
+    },
+    {
+      "name": "Clorysol Algicida piscinas",
+      "category": "Piscinas",
+      "brand": "Clorysol",
+      "images": [
+        "IMG_7679",
+        "IMG_7680"
+      ]
+    },
+    {
+      "name": "Killer Mata arañas y cucarachas",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Killer",
+      "images": [
+        "IMG_7684",
+        "IMG_7685"
+      ]
+    },
+    {
+      "name": "Killer Mata todo insecto",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Killer",
+      "images": [
+        "IMG_7686"
+      ]
+    },
+    {
+      "name": "Killer Casa y Jardín",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Killer",
+      "images": [
+        "IMG_7689"
+      ]
+    },
+    {
+      "name": "Killer Mata moscas y mosquitos",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Killer",
+      "images": [
+        "IMG_7691"
+      ]
+    },
+    {
+      "name": "Sapolio Ambientador Manzana y Canela",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Sapolio",
+      "images": [
+        "IMG_7687"
+      ]
+    },
+    {
+      "name": "Sapolio Ambientador Coco Tropical",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Sapolio",
+      "images": [
+        "IMG_7690"
+      ]
+    },
+    {
+      "name": "Poett Ambientador Frescura de lavanda",
+      "category": "Insecticidas y ambientadores",
+      "brand": "Poett",
+      "images": [
+        "IMG_7688"
+      ]
+    },
+    {
+      "name": "Desodorante Líquido 1 L",
+      "category": "Insecticidas y ambientadores",
+      "brand": "PROASIN",
+      "images": [
+        "IMG_7638",
+        "IMG_7639",
+        "IMG_7640"
+      ],
+      "variations": [
+        {
+          "attribute": "Color",
+          "value": "Rojo"
+        },
+        {
+          "attribute": "Color",
+          "value": "Naranja"
+        },
+        {
+          "attribute": "Color",
+          "value": "Amarillo"
+        }
+      ]
+    }
+  ]
+}
